@@ -19,9 +19,8 @@ export default {
 		},
 		extend: {
 			fontFamily: {
-				'heading': ['Nunito', 'sans-serif'],
-				'body': ['Lora', 'serif'],
-				'sans': ['Nunito', 'sans-serif'],
+				'sans': ['Roboto', 'sans-serif'],
+				'harabara': ['Harabara', 'sans-serif'],
 			},
 			colors: {
 				border: 'hsl(var(--border))',
